@@ -1,0 +1,1 @@
+This wiki is intended for staff members but you're welcome to look around!
