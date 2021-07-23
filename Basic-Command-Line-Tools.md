@@ -49,7 +49,7 @@ Tip if you don't want to have to type the username and password for the mysql co
 [mysql]
 user=root
 host=localhost
-password='rjfrank'
+password='xyz'
 socket=/var/run/mysqld/mysqld.sock
 ```
 
