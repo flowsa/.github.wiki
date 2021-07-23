@@ -1,1 +1,1 @@
-Development wiki
+Public repository
